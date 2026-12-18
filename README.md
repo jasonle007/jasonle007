@@ -11,3 +11,4 @@
 
 
 - [LinkedIn](https://www.linkedin.com/in/jason-q-le/)
+- [Resume (PDF)](https://github.com/jasonle007/resume/blob/main/JasonLeResume.pdf)
